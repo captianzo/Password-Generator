@@ -1,0 +1,119 @@
+body {
+	background-color: #1C2430;
+	color: white;
+	text-align: center;
+	font-family: "Inter";
+	font-optical-sizing: auto;
+}
+
+.genText {
+	display: flex;
+	flex-direction: column;
+	margin: 40px;
+}
+
+#gen {
+	margin: 5px;
+	color: white;
+	font-weight: 700;
+	font-size: 70px;
+}
+
+#ran-pass {
+	margin: 5px;
+	color: #48D682;
+	font-weight: 700;
+	font-size: 70px;
+}
+
+#insecure-pass {
+	margin: 5px;
+	color: #C6CED8;
+	font-weight: 400;
+	font-size: 25px;
+}
+
+#gen-pass {
+	background-color: #14B077;
+	color: rgb(224, 224, 224);
+	padding: 15px;
+	font-size: 25px;
+	border-radius: 10px;
+	border: none;
+	cursor: pointer;
+	transition: transform 0.2s ease;
+	margin-bottom: 30px;
+	margin-top: 10px;
+}
+
+#gen-pass:hover {
+	transform: scale(1.03);
+}
+
+hr {
+	border: none;
+	height: 1px;
+	background-color: rgba(255, 255, 255, 0.2);
+	width: 60%;
+	margin: 30px auto;
+}
+
+.passes{
+	display: flex;
+	justify-content: center;
+	justify-items: center;
+	color: #48D682;
+	gap: 15px;
+}
+
+.pass{
+	background-color: #232F40;
+	padding: 15px;
+	margin: 20px;
+	width: auto;
+	border-radius: 10px;
+	font-size: 20px;
+}
+
+.controls {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	gap: 25px;
+	margin: 20px 0 30px 0;
+	flex-wrap: wrap;
+}
+
+.controls label {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	font-size: 14px;
+	color: #C6CED8;
+	cursor: pointer;
+}
+
+.controls input[type="checkbox"] {
+	accent-color: #48D682;
+	cursor: pointer;
+}
+
+#length {
+	background-color: #232F40;
+	color: white;
+	border: 1px solid rgba(255, 255, 255, 0.2);
+	padding: 10px 12px;
+	border-radius: 8px;
+	font-size: 14px;
+	outline: none;
+	width: 150px;
+}
+
+#length::placeholder {
+	color: #9CA3AF;
+}
+
+#length:focus {
+	border-color: #48D682;
+	box-shadow: 0 0 0 2px rgba(72, 214, 130, 0.2);
+}
